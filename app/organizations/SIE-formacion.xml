@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="ASCII"?>
+<organization:Organization xmlns:organization="http://documentation.bonitasoft.com/organization-xml-schema/1.1">
+  <customUserInfoDefinitions/>
+  <users>
+    <user userName="Javier">
+      <firstName>Javier</firstName>
+      <lastName>.</lastName>
+      <title>h</title>
+      <jobTitle>h</jobTitle>
+      <personalData/>
+      <professionalData>
+        <email>j</email>
+        <phoneNumber>8</phoneNumber>
+        <mobileNumber>8</mobileNumber>
+        <faxNumber>8</faxNumber>
+        <building>j</building>
+        <room>1</room>
+        <address>j</address>
+        <zipCode>8</zipCode>
+        <city>j</city>
+        <state>j</state>
+        <country>j</country>
+        <website>j</website>
+      </professionalData>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Fernando">
+      <firstName>Fernando</firstName>
+      <lastName>.</lastName>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Antonio">
+      <firstName>Antonio</firstName>
+      <lastName>.</lastName>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+  </users>
+  <roles>
+    <role name="Gestion">
+      <displayName>Gestion</displayName>
+    </role>
+    <role name="Instructor">
+      <displayName>Instructor</displayName>
+    </role>
+    <role name="Alumno">
+      <displayName>Alumno</displayName>
+    </role>
+  </roles>
+  <groups>
+    <group name="SIE">
+      <displayName>SIE</displayName>
+    </group>
+    <group name="Gestion" parentPath="/SIE">
+      <displayName>Gestion</displayName>
+    </group>
+    <group name="Instructor" parentPath="/SIE">
+      <displayName>Instructor</displayName>
+    </group>
+    <group name="Alumno" parentPath="/SIE">
+      <displayName>Alumno</displayName>
+    </group>
+  </groups>
+  <memberships>
+    <membership>
+      <userName>Javier</userName>
+      <roleName>Gestion</roleName>
+      <groupName>Gestion</groupName>
+      <groupParentPath>/SIE</groupParentPath>
+    </membership>
+    <membership>
+      <userName>Fernando</userName>
+      <roleName>Instructor</roleName>
+      <groupName>Instructor</groupName>
+      <groupParentPath>/SIE</groupParentPath>
+    </membership>
+    <membership>
+      <userName>Antonio</userName>
+      <roleName>Alumno</roleName>
+      <groupName>Alumno</groupName>
+      <groupParentPath>/SIE</groupParentPath>
+    </membership>
+  </memberships>
+</organization:Organization>
